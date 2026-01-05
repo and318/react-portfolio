@@ -21,9 +21,6 @@ const Welcome: React.FC = () => {
             <p>DISEÑADOR FRONT-END</p>
           </header>
           <div className="social-icons">
-            <a href="https://twitter.com/and318" target="_blank" rel="noopener noreferrer" className="btn btn-round btn-clear btn-twitter"><FontAwesomeIcon icon={faTwitter} /></a>
-            <a href="https://www.facebook.com/and318" target="_blank" rel="noopener noreferrer" className="btn btn-round btn-clear btn-facebook"><FontAwesomeIcon icon={faFacebook} /></a>
-            <a href="http://instagram.com/and318" target="_blank" rel="noopener noreferrer" className="btn btn-round btn-clear btn-instagram"><FontAwesomeIcon icon={faInstagram} /></a>
             <a href="http://www.linkedin.com/pub/andr%C3%A9s-saavedra/23/565/393" target="_blank" rel="noopener noreferrer" className="btn btn-round btn-clear btn-linkedin"><FontAwesomeIcon icon={faLinkedin} /></a>
           </div>
           <Link
